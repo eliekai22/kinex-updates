@@ -1,8 +1,8 @@
 {
-    "versionCode":  63,
-    "versionName":  "0.9.13",
-    "apkUrl":  "https://raw.githubusercontent.com/eliekai22/kinex-updates/main/KINEX-0.9.13-CLIENT.apk",
-    "sha256":  "aca6f1d44e98439c4a6e59fc6ade1de72f717251d857dba2356ff1c1fd82c21e",
-    "notes":  "SlimTech Motion CLIENT 0.9.13",
+    "versionCode":  64,
+    "versionName":  "0.9.14",
+    "apkUrl":  "https://raw.githubusercontent.com/eliekai22/kinex-updates/main/KINEX-0.9.14-CLIENT.apk",
+    "sha256":  "e4e5fc0dac3a5af423c606856e0df1dd14e552c61c0c7a18e380197655f9d23a",
+    "notes":  "SlimTech Motion CLIENT 0.9.14",
     "signerSha256":  "43aaa7c1fee6a7ced0acad1bf88560e37c45fed186249cc2764d1685c9afaf65"
 }
